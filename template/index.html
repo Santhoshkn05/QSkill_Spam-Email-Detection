@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Mail Detector</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Spam Mail Detector</h1>
+        <p class="subtitle">Enter a message to check whether it is Spam or Non-Spam.</p>
+
+        <form method="POST" action="/">
+            <label for="message">Message:</label>
+            <textarea
+                id="message"
+                name="message"
+                placeholder="Enter your message here...">{{ message }}</textarea>
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if error %}
+        <p class="error">{{ error }}</p>
+        {% endif %}
+
+        {% if result %}
+        <div class="result {{ result.label | lower }}">
+            <h2>{{ result.label }}</h2>
+            <p>Ham Probability: {{ result.ham_probability }}%</p>
+            <p>Spam Probability: {{ result.spam_probability }}%</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

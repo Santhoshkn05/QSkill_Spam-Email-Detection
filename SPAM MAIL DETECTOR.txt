@@ -1,0 +1,80 @@
+                    SPAM MAIL DETECTOR
+
+                           START
+                             │
+                             ▼
+                Download SMS Spam Dataset
+                             │
+                             ▼
+                    Load Dataset (Pandas)
+                             │
+                             ▼
+                    Explore Dataset
+                             │
+                             ├── Check shape
+                             ├── Check columns
+                             ├── Check missing values
+                             └── Check spam/ham counts
+                             │
+                             ▼
+                   Separate Features & Labels
+                             │
+                             ├── X = Messages
+                             └── y = Spam/Ham
+                             │
+                             ▼
+                    Encode Labels
+                             │
+                             ├── ham → 0
+                             └── spam → 1
+                             │
+                             ▼
+                    Text Preprocessing
+                             │
+                             ├── Lowercase
+                             ├── Remove punctuation
+                             ├── Tokenization
+                             ├── Remove stopwords
+                             └── Stemming (optional)
+                             │
+                             ▼
+              Convert Text → Numerical Features
+                             │
+                             ├── Bag of Words
+                             │        OR
+                             └── TF-IDF
+                             │
+                             ▼
+                    Train-Test Split
+                             │
+                             ├── X_train
+                             ├── X_test
+                             ├── y_train
+                             └── y_test
+                             │
+                             ▼
+                      Train Model
+                             │
+                             ├── Naive Bayes
+                             │       OR
+                             └── Logistic Regression
+                             │
+                             ▼
+                      Make Predictions
+                             │
+                             ▼
+                     Evaluate Model
+                             │
+                             ├── Accuracy
+                             ├── Precision
+                             ├── Recall
+                             └── F1 Score
+                             │
+                             ▼
+                    Save Trained Model
+                             │
+                             ▼
+                  Predict Custom Messages
+                             │
+                             ▼
+                          END
